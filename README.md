@@ -1,6 +1,6 @@
 # DevOps Deployment Proxy
 
-Nginx proxy for our Application
+Nginx proxy for our APP
 
 ## Usage
 
